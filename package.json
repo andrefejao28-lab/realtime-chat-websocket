@@ -1,0 +1,24 @@
+{
+  "name": "realtime-chat-websocket",
+  "version": "1.0.0",
+  "description": "A simple real-time chat application using WebSockets.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "websocket",
+    "chat",
+    "realtime",
+    "nodejs",
+    "express",
+    "ws"
+  ],
+  "author": "André Luiz Corrêa",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "ws": "^7.4.6"
+  }
+}
